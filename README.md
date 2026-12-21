@@ -1,8 +1,8 @@
-# Bilingual Mini CRM & Customer Tracker — Excel & Google Sheets Template (English/繁體中文) 雙語個人賣家客戶管理範本
+# Bilingual Mini CRM & Customer Tracker — Excel & Google Sheets Template | 雙語迷你客戶關係管理追蹤表範本
 
 繁中＋英文雙語 Excel CRM 模板｜無巨集·無外部連結·不收集資料·開檔即用。Bilingual Excel Mini CRM template for solo sellers.
 
-**Format / 格式:** Editable .xlsx spreadsheet, no macros — open in Microsoft Excel, or import into Google Sheets (File > Import). / 可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 開啟，或匯入 Google Sheets（檔案 > 匯入）。
+**Format / 格式:** Editable .xlsx spreadsheet, no macros — open in Microsoft Excel, or import into Google Sheets (File > Import). 可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 開啟，或匯入 Google Sheets（檔案 > 匯入）。
 
 ## 試用版 vs 完整版 / Trial vs Full
 
@@ -18,14 +18,14 @@
 
 可改貨幣；試用資料貼上值遷移。私隱：只作客戶紀錄，不提供法律意見；遵守PDPO及反濫發規定，取得同意才聯絡；範例全虛構。
 
-**How do I open it in Google Sheets? / 如何用 Google Sheets 開啟？** Download the .xlsx file, then in Google Sheets choose File > Import and upload it. / 下載 .xlsx 檔案後，在 Google Sheets 選擇「檔案 > 匯入」並上傳。
-**Is it bilingual? / 是雙語嗎？** Yes — labels are in English and Traditional Chinese (繁體中文). / 是，標籤同時有英文與繁體中文。
-**Does it contain macros? / 含巨集嗎？** No. It is an editable .xlsx spreadsheet with no macros. / 不含，是可編輯 .xlsx 試算表，不含巨集。
+**How do I open it in Google Sheets? / 如何在 Google Sheets 開啟？** Download the .xlsx file, then in Google Sheets choose File > Import and upload it. / 下載 .xlsx 檔案後，在 Google Sheets 選擇「檔案 > 匯入」並上傳。
+**Is it bilingual? / 是雙語嗎？** Yes — English and Traditional Chinese （繁體中文） side by side. 是，英文與繁體中文並列。
+**Does it contain macros? / 含巨集嗎？** No macros; it is an editable .xlsx spreadsheet template. 不含巨集，是可編輯的 .xlsx 試算表範本。
 
 ## More Bilingual Excel & Google Sheets Templates / 更多雙語範本
-- [All bilingual templates directory — 雙語範本目錄](https://github.com/the-little-tools/the-little-tools)
-- [Full templates on Payhip — Payhip 完整版範本](https://payhip.com/Thetoolforyoutouse)
-- [Full templates on Ko-fi — Ko-fi 完整版範本](https://ko-fi.com/effectivetools/shop)
+- [All free trial templates / 全部免費試用範本](https://github.com/the-little-tools)
+- [Full templates on Payhip / Payhip 完整版](https://payhip.com/Thetoolforyoutouse)
+- [Full templates on Ko-fi / Ko-fi 完整版](https://ko-fi.com/effectivetools/shop)
 
 支援 kings-museing@muse.ai，下載後不退款、損毀免費修復。License © The tool — P-032 Mini CRM v1.0 單一買家個人/小生意使用。
 
